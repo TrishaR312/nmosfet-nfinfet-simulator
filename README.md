@@ -99,11 +99,11 @@ The programs display the simulated characteristics and save the generated plots 
 
 ### FinFET \(I_D-V_{DS}\)
 
-![FinFET ID-VDS](plots/finfet_id_vds.png)
+![FinFET ID-VDS](plots/nfinfet_id_vds.png)
 
 ### FinFET \(I_D-V_{GS}\)
 
-![FinFET ID-VGS](plots/finfet_id_vgs.png)
+![FinFET ID-VGS](plots/nfinfet_id_vgs.png)
 
 ## Future Improvements
 
